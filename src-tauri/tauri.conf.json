@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "json-formatter",
+  "version": "1.0.0",
+  "identifier": "com.onemt.jsonformatter",
+  "build": {
+    "frontendDist": "../app-dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "JSON 格式化",
+        "width": 1360,
+        "height": 860,
+        "minWidth": 720,
+        "minHeight": 480,
+        "resizable": true,
+        "fullscreen": false,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "appimage"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "longDescription": "JSON 格式化工具：解析、转换、历史记录全部在本机完成，内容不上传。",
+    "shortDescription": "本地 JSON 格式化工具",
+    "linux": {
+      "deb": {
+        "depends": [],
+        "desktopTemplate": "desktop-template.desktop"
+      }
+    }
+  }
+}
